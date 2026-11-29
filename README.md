@@ -42,11 +42,14 @@ against the kit's own `grade-local` on buy-and-hold ($6.39 both ways):
 
 | | dev window |
 |---|---|
-| Net PnL | **+$4.47** |
+| Net PnL | **+$4.469705** |
 | Trades | 25 |
-| Max drawdown | 2.11% |
-| Fees | $1.67 |
+| Max drawdown | 2.1098402% |
+| Fees | $1.666129 |
 
+Verified with the kit's own `grade-local --driver process` on the exact
+submitted commit (twice, same action log both times:
+`033b1b7473c0d6762e7f966e4d1eb446640b8296d80f41161562bc439c46d5be`).
 Every 240-bar slice of the dev window: 25 trades, max drawdown at most
 2.15% — so any 240-bar race window clears the 20-trade bar with margin
 and stays far under the 25% drawdown cap.
